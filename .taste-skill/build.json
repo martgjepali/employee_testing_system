@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://localhost:3000/",
+ "root": null,
+ "kind": "software",
+ "category": "Internal employee assessments",
+ "primary": "Create session",
+ "rounds": 3,
+ "start": "2026-12-03T11:31:04.887Z",
+ "by": "gate.mjs --start"
+}

@@ -1,0 +1,51 @@
+{
+ "start": "2026-12-03T11:31:04.887Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 1,
+ "status": "error",
+ "history": [
+  {
+   "at": "2026-12-03T11:41:23.936Z",
+   "mode": "manual",
+   "status": "error",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://localhost:3000/",
+  "root": null,
+  "kind": "software",
+  "category": "Internal employee assessments",
+  "primary": "Create session",
+  "rounds": 3,
+  "start": "2026-12-03T11:31:04.887Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "4a5ea5af3f0f5ba3",
+ "page": "http://localhost:3000/",
+ "found": {
+  "fails": [],
+  "warns": [],
+  "crashed": [
+   "the copy (the page showed no <main>, <section> or <h1> to lint)",
+   "consistency.mjs could not walk 1440, 390",
+   "check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))"
+  ],
+  "seconds": {
+   "consistency": 8,
+   "layout": 1
+  }
+ },
+ "open": [],
+ "waived": [],
+ "warnCount": 0,
+ "note": "the copy (the page showed no <main>, <section> or <h1> to lint); consistency.mjs could not walk 1440, 390; check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))",
+ "at": "2026-12-03T11:41:23.936Z"
+}

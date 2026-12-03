@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T11:44:47.924Z",
+  "title": "Design System: Assessments",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Index Cobalt",
+        "tonalRamp": [
+          "oklch(15% 0.066 264.5)",
+          "oklch(24% 0.114 264.5)",
+          "oklch(35% 0.154 264.5)",
+          "oklch(46% 0.180 264.5)",
+          "oklch(58% 0.190 264.5)",
+          "oklch(70% 0.167 264.5)",
+          "oklch(83% 0.105 264.5)",
+          "oklch(95% 0.030 264.5)"
+        ]
+      },
+      "primary-deep": {
+        "role": "primary",
+        "displayName": "Deep Cobalt",
+        "tonalRamp": [
+          "oklch(15% 0.065 264.6)",
+          "oklch(24% 0.111 264.6)",
+          "oklch(35% 0.150 264.6)",
+          "oklch(46% 0.175 264.6)",
+          "oklch(58% 0.185 264.6)",
+          "oklch(70% 0.162 264.6)",
+          "oklch(83% 0.102 264.6)",
+          "oklch(95% 0.030 264.6)"
+        ]
+      },
+      "primary-wash": {
+        "role": "primary",
+        "displayName": "Cobalt Wash",
+        "tonalRamp": [
+          "oklch(15% 0.007 267.3)",
+          "oklch(24% 0.012 267.3)",
+          "oklch(35% 0.016 267.3)",
+          "oklch(46% 0.019 267.3)",
+          "oklch(58% 0.020 267.3)",
+          "oklch(70% 0.017 267.3)",
+          "oklch(83% 0.011 267.3)",
+          "oklch(95% 0.003 267.3)"
+        ]
+      },
+      "prior-series": {
+        "role": "primary",
+        "displayName": "Prior-Session Blue",
+        "tonalRamp": [
+          "oklch(15% 0.029 267.6)",
+          "oklch(24% 0.049 267.6)",
+          "oklch(35% 0.066 267.6)",
+          "oklch(46% 0.078 267.6)",
+          "oklch(58% 0.082 267.6)",
+          "oklch(70% 0.072 267.6)",
+          "oklch(83% 0.045 267.6)",
+          "oklch(95% 0.013 267.6)"
+        ]
+      },
+      "comparison-navy": {
+        "role": "secondary",
+        "displayName": "Comparison Navy",
+        "tonalRamp": [
+          "oklch(15% 0.028 262.9)",
+          "oklch(24% 0.047 262.9)",
+          "oklch(35% 0.064 262.9)",
+          "oklch(46% 0.075 262.9)",
+          "oklch(58% 0.079 262.9)",
+          "oklch(70% 0.069 262.9)",
+          "oklch(83% 0.043 262.9)",
+          "oklch(95% 0.013 262.9)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Cool-Gray Canvas",
+        "tonalRamp": [
+          "oklch(15% 0.005 264.5)",
+          "oklch(24% 0.008 264.5)",
+          "oklch(35% 0.011 264.5)",
+          "oklch(46% 0.013 264.5)",
+          "oklch(58% 0.014 264.5)",
+          "oklch(70% 0.012 264.5)",
+          "oklch(83% 0.008 264.5)",
+          "oklch(95% 0.002 264.5)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Work Surface White",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(24% 0.000 0)",
+          "oklch(35% 0.000 0)",
+          "oklch(46% 0.000 0)",
+          "oklch(58% 0.000 0)",
+          "oklch(70% 0.000 0)",
+          "oklch(83% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      },
+      "rail": {
+        "role": "neutral",
+        "displayName": "Rail White",
+        "tonalRamp": [
+          "oklch(15% 0.005 264.5)",
+          "oklch(24% 0.008 264.5)",
+          "oklch(35% 0.011 264.5)",
+          "oklch(46% 0.013 264.5)",
+          "oklch(58% 0.014 264.5)",
+          "oklch(70% 0.012 264.5)",
+          "oklch(83% 0.008 264.5)",
+          "oklch(95% 0.002 264.5)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.017 263.2)",
+          "oklch(24% 0.029 263.2)",
+          "oklch(35% 0.039 263.2)",
+          "oklch(46% 0.046 263.2)",
+          "oklch(58% 0.049 263.2)",
+          "oklch(70% 0.043 263.2)",
+          "oklch(83% 0.027 263.2)",
+          "oklch(95% 0.008 263.2)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "tonalRamp": [
+          "oklch(15% 0.014 258.8)",
+          "oklch(24% 0.025 258.8)",
+          "oklch(35% 0.033 258.8)",
+          "oklch(46% 0.039 258.8)",
+          "oklch(58% 0.041 258.8)",
+          "oklch(70% 0.036 258.8)",
+          "oklch(83% 0.023 258.8)",
+          "oklch(95% 0.007 258.8)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divider",
+        "tonalRamp": [
+          "oklch(15% 0.005 260.7)",
+          "oklch(24% 0.009 260.7)",
+          "oklch(35% 0.012 260.7)",
+          "oklch(46% 0.014 260.7)",
+          "oklch(58% 0.015 260.7)",
+          "oklch(70% 0.013 260.7)",
+          "oklch(83% 0.008 260.7)",
+          "oklch(95% 0.002 260.7)"
+        ]
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Border",
+        "tonalRamp": [
+          "oklch(15% 0.008 259.2)",
+          "oklch(24% 0.013 259.2)",
+          "oklch(35% 0.017 259.2)",
+          "oklch(46% 0.020 259.2)",
+          "oklch(58% 0.021 259.2)",
+          "oklch(70% 0.019 259.2)",
+          "oklch(83% 0.012 259.2)",
+          "oklch(95% 0.003 259.2)"
+        ]
+      },
+      "status-closed": {
+        "role": "semantic",
+        "displayName": "Closed Slate",
+        "tonalRamp": [
+          "oklch(15% 0.016 259.2)",
+          "oklch(24% 0.028 259.2)",
+          "oklch(35% 0.037 259.2)",
+          "oklch(46% 0.044 259.2)",
+          "oklch(58% 0.046 259.2)",
+          "oklch(70% 0.041 259.2)",
+          "oklch(83% 0.025 259.2)",
+          "oklch(95% 0.007 259.2)"
+        ]
+      },
+      "status-closed-wash": {
+        "role": "semantic",
+        "displayName": "Closed Wash",
+        "tonalRamp": [
+          "oklch(15% 0.005 264.5)",
+          "oklch(24% 0.008 264.5)",
+          "oklch(35% 0.011 264.5)",
+          "oklch(46% 0.013 264.5)",
+          "oklch(58% 0.014 264.5)",
+          "oklch(70% 0.012 264.5)",
+          "oklch(83% 0.008 264.5)",
+          "oklch(95% 0.002 264.5)"
+        ]
+      },
+      "status-open": {
+        "role": "semantic",
+        "displayName": "Open Green",
+        "tonalRamp": [
+          "oklch(15% 0.030 164.4)",
+          "oklch(24% 0.051 164.4)",
+          "oklch(35% 0.069 164.4)",
+          "oklch(46% 0.081 164.4)",
+          "oklch(58% 0.085 164.4)",
+          "oklch(70% 0.075 164.4)",
+          "oklch(83% 0.047 164.4)",
+          "oklch(95% 0.014 164.4)"
+        ]
+      },
+      "status-open-wash": {
+        "role": "semantic",
+        "displayName": "Open Wash",
+        "tonalRamp": [
+          "oklch(15% 0.009 160.6)",
+          "oklch(24% 0.015 160.6)",
+          "oklch(35% 0.020 160.6)",
+          "oklch(46% 0.023 160.6)",
+          "oklch(58% 0.025 160.6)",
+          "oklch(70% 0.022 160.6)",
+          "oklch(83% 0.014 160.6)",
+          "oklch(95% 0.004 160.6)"
+        ]
+      },
+      "status-draft": {
+        "role": "semantic",
+        "displayName": "Draft Amber",
+        "tonalRamp": [
+          "oklch(15% 0.032 72.1)",
+          "oklch(24% 0.055 72.1)",
+          "oklch(35% 0.075 72.1)",
+          "oklch(46% 0.087 72.1)",
+          "oklch(58% 0.092 72.1)",
+          "oklch(70% 0.081 72.1)",
+          "oklch(83% 0.051 72.1)",
+          "oklch(95% 0.015 72.1)"
+        ]
+      },
+      "status-draft-wash": {
+        "role": "semantic",
+        "displayName": "Draft Wash",
+        "tonalRamp": [
+          "oklch(15% 0.013 85.3)",
+          "oklch(24% 0.023 85.3)",
+          "oklch(35% 0.031 85.3)",
+          "oklch(46% 0.036 85.3)",
+          "oklch(58% 0.038 85.3)",
+          "oklch(70% 0.033 85.3)",
+          "oklch(83% 0.021 85.3)",
+          "oklch(95% 0.006 85.3)"
+        ]
+      },
+      "error": {
+        "role": "semantic",
+        "displayName": "Error Red",
+        "tonalRamp": [
+          "oklch(15% 0.053 23.7)",
+          "oklch(24% 0.091 23.7)",
+          "oklch(35% 0.122 23.7)",
+          "oklch(46% 0.143 23.7)",
+          "oklch(58% 0.151 23.7)",
+          "oklch(70% 0.133 23.7)",
+          "oklch(83% 0.083 23.7)",
+          "oklch(95% 0.024 23.7)"
+        ]
+      },
+      "error-wash": {
+        "role": "semantic",
+        "displayName": "Error Wash",
+        "tonalRamp": [
+          "oklch(15% 0.006 17.4)",
+          "oklch(24% 0.010 17.4)",
+          "oklch(35% 0.013 17.4)",
+          "oklch(46% 0.015 17.4)",
+          "oklch(58% 0.016 17.4)",
+          "oklch(70% 0.014 17.4)",
+          "oklch(83% 0.009 17.4)",
+          "oklch(95% 0.003 17.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Page title",
+        "purpose": "Names the current workspace view or assessment."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Introduces a work panel, comparison, or assessment question."
+      },
+      "title": {
+        "displayName": "Record heading",
+        "purpose": "Names an individual session or result group."
+      },
+      "body": {
+        "displayName": "Body text",
+        "purpose": "Carries interface copy and field values."
+      },
+      "label": {
+        "displayName": "Data label",
+        "purpose": "Identifies table columns and filters."
+      },
+      "comparison-metric": {
+        "displayName": "Comparison metric",
+        "purpose": "Makes aggregate scores and changes align across slots."
+      }
+    },
+    "shadows": [
+      {
+        "name": "mobile-navigation",
+        "value": "0 12px 26px #192b5220",
+        "purpose": "Separates expanded mobile navigation from the work surface underneath."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-state",
+        "value": "140ms ease",
+        "purpose": "Transitions the background, text and border of buttons and the background and text of rail navigation."
+      },
+      {
+        "name": "comparison-bar",
+        "value": "220ms ease-out",
+        "purpose": "Transitions bar widths when the selected comparison data changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0.01ms",
+        "purpose": "Suppresses transitions for users who prefer reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-rail",
+        "value": "1200px"
+      },
+      {
+        "name": "single-column-dashboard",
+        "value": "1010px"
+      },
+      {
+        "name": "mobile-menu",
+        "value": "750px"
+      },
+      {
+        "name": "stacked-form",
+        "value": "510px"
+      },
+      {
+        "name": "compact-utility-header",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Create, save, or advance an assessment.",
+      "html": "<button type=\"button\" class=\"ds-button-primary\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 5v14M5 12h14\"></path></svg>Create session</button>",
+      "css": ".ds-button-primary { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; text-align: center; border-radius: 8px; transition: background-color 140ms, color 140ms, border-color 140ms; background: var(--blue, #2454d8); border: 1px solid var(--blue, #2454d8); color: #fff; padding: 7px 14px; } .ds-button-primary:enabled { cursor: pointer; } .ds-button-primary:hover:enabled { background: var(--blue-dark, #1a42b3); border-color: var(--blue-dark, #1a42b3); } .ds-button-primary:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } .ds-button-primary:disabled { opacity: .58; } .ds-button-primary svg { flex: none; } @media (max-width: 750px) { .ds-button-primary { min-height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-button-primary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Open related information or take a secondary action.",
+      "html": "<button type=\"button\" class=\"ds-button-secondary\">View session<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"></path></svg></button>",
+      "css": ".ds-button-secondary { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; text-align: center; border-radius: 8px; transition: background-color 140ms, color 140ms, border-color 140ms; background: #fff; border: 1px solid #d8e1ee; color: var(--ink, #17233b); padding: 7px 14px; } .ds-button-secondary:enabled { cursor: pointer; } .ds-button-secondary:hover:enabled { background: #f6f8ff; color: var(--blue-dark, #1a42b3); border-color: #b8c8eb; } .ds-button-secondary:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } .ds-button-secondary:disabled { opacity: .58; } .ds-button-secondary svg { flex: none; } @media (max-width: 750px) { .ds-button-secondary { min-height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-button-secondary { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Text button",
+      "kind": "button",
+      "refersTo": "button-text",
+      "description": "Navigate within a panel or return to the preceding screen.",
+      "html": "<button type=\"button\" class=\"ds-button-text\">View all results<svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"></path></svg></button>",
+      "css": ".ds-button-text { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; text-align: center; border-radius: 8px; transition: background-color 140ms, color 140ms, border-color 140ms; background: transparent; border: 0; color: var(--blue-dark, #1a42b3); padding: 4px 7px; } .ds-button-text:enabled { cursor: pointer; } .ds-button-text:hover:enabled { background: var(--blue-wash, #ebf1ff); } .ds-button-text:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } .ds-button-text:disabled { opacity: .58; } .ds-button-text svg { flex: none; } @media (max-width: 750px) { .ds-button-text { min-height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-button-text { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Icon button",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Open an individual record from a table or list.",
+      "html": "<button type=\"button\" class=\"ds-button-icon\" aria-label=\"View result\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"></path></svg></button>",
+      "css": ".ds-button-icon { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; text-align: center; border-radius: 8px; transition: background-color 140ms, color 140ms, border-color 140ms; background: transparent; border: 0; color: var(--blue-dark, #1a42b3); width: 42px; } .ds-button-icon:enabled { cursor: pointer; } .ds-button-icon:hover:enabled { background: var(--blue-wash, #ebf1ff); } .ds-button-icon:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } .ds-button-icon:disabled { opacity: .58; } .ds-button-icon svg { flex: none; } @media (max-width: 750px) { .ds-button-icon { min-height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-button-icon { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Removal button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Remove an item through its confirmation flow.",
+      "html": "<button type=\"button\" class=\"ds-button-danger\">Remove question</button>",
+      "css": ".ds-button-danger { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 650; display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; text-align: center; border-radius: 8px; transition: background-color 140ms, color 140ms, border-color 140ms; background: #fff4f4; border: 1px solid #f0d6d6; color: #9b282c; padding: 7px 14px; } .ds-button-danger:enabled { cursor: pointer; } .ds-button-danger:hover:enabled { background: #ffe6e6; } .ds-button-danger:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } .ds-button-danger:disabled { opacity: .58; } .ds-button-danger svg { flex: none; } @media (max-width: 750px) { .ds-button-danger { min-height: 44px; } } @media (prefers-reduced-motion: reduce) { .ds-button-danger { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "text-field",
+      "description": "Labels sit directly above white, cool-bordered text inputs.",
+      "html": "<label class=\"ds-field\">First name<input class=\"ds-field-input\" name=\"first\" value=\"Sofia\"></label>",
+      "css": ".ds-field { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-size: .83rem; font-weight: 620; color: var(--ink, #17233b); display: grid; gap: 4px; } .ds-field-input { font: inherit; box-sizing: border-box; min-width: 0; min-height: 42px; padding: 7px 9px; border: 1px solid #d7e0ee; border-radius: 8px; color: var(--ink, #17233b); background: #fff; } .ds-field-input:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; }"
+    },
+    {
+      "name": "Workspace navigation",
+      "kind": "nav",
+      "refersTo": "workspace-nav-item",
+      "description": "The current section uses cobalt on a pale selection fill.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace\"><button type=\"button\" class=\"ds-nav-item\" aria-current=\"page\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z\"></path></svg><span>Overview</span></button><button type=\"button\" class=\"ds-nav-item\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm-2 5h18M8 2v4m8-4v4m-8 8h2m4 0h2m-8 4h2\"></path></svg><span>Test sessions</span></button></nav>",
+      "css": ".ds-nav { display: grid; gap: 5px; background: #fcfdff; } .ds-nav-item { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; font-weight: 600; border: 0; width: 100%; background: transparent; padding: 0 11px; color: var(--muted, #54637a); display: flex; gap: 11px; align-items: center; text-align: left; min-height: 44px; border-radius: 8px; cursor: pointer; transition: background-color 140ms, color 140ms; } .ds-nav-item svg { flex: none; } .ds-nav-item:hover { background: #f0f4fb; color: var(--ink, #17233b); } .ds-nav-item[aria-current] { background: var(--blue-wash, #ebf1ff); color: #1744b9; } .ds-nav-item:focus-visible { outline: 2px solid var(--blue, #2454d8); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-nav-item { transition-duration: 0.01ms; } }"
+    },
+    {
+      "name": "Session status chips",
+      "kind": "chip",
+      "refersTo": "status-chip-open",
+      "description": "Open, draft, and closed states use a labeled dot and tonal wash.",
+      "html": "<div class=\"ds-status-group\"><span class=\"ds-status ds-status-open\"><i></i>Open</span><span class=\"ds-status ds-status-draft\"><i></i>Draft</span><span class=\"ds-status\"><i></i>Closed</span></div>",
+      "css": ".ds-status-group { display: flex; flex-wrap: wrap; gap: 8px; } .ds-status { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; display: inline-flex; align-items: center; gap: 5px; border-radius: 6px; padding: 3px 7px; font-size: .72rem; line-height: 1.3; font-weight: 700; white-space: nowrap; color: #43536c; background: #edf0f6; } .ds-status i { width: 6px; height: 6px; background: currentColor; border-radius: 50%; } .ds-status-open { color: #196449; background: #e3f6eb; } .ds-status-draft { color: #795011; background: #fff2d7; }"
+    },
+    {
+      "name": "Work panel",
+      "kind": "card",
+      "refersTo": "work-panel",
+      "description": "A ruled white panel groups a heading, context, and related content.",
+      "html": "<section class=\"ds-panel\"><header class=\"ds-panel-header\"><div><h2>Active session</h2><p>Participation and deadline</p></div><span class=\"ds-panel-icon\"><svg width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 4h14a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm-2 5h18M8 2v4m8-4v4m-8 8h2m4 0h2m-8 4h2\"></path></svg></span></header><div class=\"ds-panel-session\"><h3>Annual assessment 2026</h3><p>Closes 15 December 2026</p></div></section>",
+      "css": ".ds-panel { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; display: flex; flex-direction: column; color: var(--ink, #17233b); background: var(--surface, #fff); border: 1px solid var(--line, #e0e6f0); border-radius: var(--radius, 14px); padding: 21px; } .ds-panel-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 11px; } .ds-panel-header h2 { margin: 0; font-size: 1.18rem; font-weight: 680; line-height: 1.25; letter-spacing: -.025em; } .ds-panel-header p { margin: 5px 0 0; color: var(--muted, #54637a); font-size: .83rem; } .ds-panel-icon { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 9px; background: #edf2fd; color: #2450b8; flex: none; } .ds-panel-session { margin-top: 19px; } .ds-panel-session h3 { margin: 9px 0 6px; font-size: 1rem; font-weight: 650; line-height: 1.3; } .ds-panel-session p { margin: 0; color: var(--muted, #54637a); font-size: .8rem; } @media (max-width: 510px) { .ds-panel { padding: 15px; } }"
+    },
+    {
+      "name": "Comparison band",
+      "kind": "custom",
+      "refersTo": "comparison-band",
+      "description": "Navy sets apart the two session averages and their difference.",
+      "html": "<div class=\"ds-band-preview\"><section class=\"ds-band\" aria-label=\"Performance comparison\"><div class=\"ds-band-copy\"><span class=\"ds-band-icon\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3 17 6-6 4 4 7-8m-5 0h5v5\"></path></svg></span><div><h2>Performance comparison</h2><p>Annual assessment 2026 vs Annual assessment 2025</p></div></div><div class=\"ds-band-values\"><div><span>Current average</span><strong>85%</strong></div><div><span>Previous average</span><strong>74%</strong></div><div><span>Change</span><strong class=\"ds-band-positive\">+11 <small>pts</small></strong></div></div></section></div>",
+      "css": ".ds-band-preview { container-type: inline-size; } .ds-band { font: 14px/1.5 \"Segoe UI\", system-ui, sans-serif; position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(390px, .99fr); align-items: center; gap: 26px; padding: 24px 25px; background: var(--navy, #172b54); color: #fff; border-radius: var(--radius, 14px); } .ds-band::after { content: \"\"; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 100% 0%, #2850a0 0, transparent 68%); pointer-events: none; } .ds-band-copy { display: flex; gap: 13px; align-items: flex-start; } .ds-band-icon { display: grid; width: 43px; height: 43px; place-items: center; flex: none; color: #e7efff; background: #ffffff19; border: 1px solid #ffffff28; border-radius: 10px; } .ds-band-copy h2 { margin: 0 0 5px; font-size: 1.18rem; font-weight: 680; line-height: 1.25; letter-spacing: -.025em; } .ds-band-copy p, .ds-band-values span { margin: 0; color: #d4e1fb; font-size: .81rem; } .ds-band-values { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .ds-band-values > div { border-left: 1px solid #ffffff33; padding-left: 14px; } .ds-band-values strong { display: block; margin-top: 4px; font-size: 1.9rem; letter-spacing: -.035em; font-variant-numeric: tabular-nums; line-height: 1.16; } .ds-band-values small { font-size: .75rem; font-weight: 600; letter-spacing: 0; } .ds-band-values .ds-band-positive { color: #aef3cf; } @media (max-width: 1200px) { .ds-band { grid-template-columns: minmax(0, 1fr) minmax(340px, .98fr); gap: 13px; } } @media (max-width: 1010px) { .ds-band { grid-template-columns: minmax(0, 1fr); } .ds-band-values { margin-top: 5px; } } @media (max-width: 510px) { .ds-band { padding: 15px; } .ds-band-values { gap: 5px; } .ds-band-values > div { padding-left: 7px; } .ds-band-values strong { font-size: 1.42rem; } .ds-band-values span { font-size: .72rem; } } @container (max-width: 700px) { .ds-band { grid-template-columns: minmax(0, 1fr); } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cobalt Notebook Index",
+    "overview": "The workspace reads like a cobalt notebook index. A cool-gray canvas frames white work surfaces, while cobalt marks the actions and selections that move work forward. Headings, fine rules, and aligned figures give administrators a consistent reading order across comparisons, records, and editors.\n\nEmployee views use the same controls and surfaces in a narrower column. A single question, its available answers, and the next action share the same reading path. Review rows then make the selected and correct answers easy to find.",
+    "keyCharacteristics": [
+      "White work surfaces on a pale blue-gray canvas.",
+      "Cobalt selection, fine dividers, and navy for concentrated comparisons.",
+      "Aligned figures, compact labels, and readable record rows."
+    ],
+    "rules": [
+      {
+        "name": "The Cobalt Selection Rule",
+        "body": "Use cobalt for the primary action, selection, progress, and the current data series. Give prior data a lighter blue with a visible period label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Aligned Numbers Rule",
+        "body": "Use tabular numerals for comparable figures and align percentages on a common edge.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tonal Layers Rule",
+        "body": "Separate adjacent surfaces with cool-gray rules and tonal shifts. Add a shadow where mobile navigation overlays the workspace.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do pair state colors with visible text, and use check or cross icons in answer review.",
+      "Do preserve shared scales and reading order when comparisons stack on smaller screens.",
+      "Do let English and Italian labels wrap in page headings, record rows, and action groups."
+    ],
+    "donts": [
+      "Don't substitute a zero for a missing score. Use the em dash and leave the comparison track unfilled.",
+      "Don't use status colors as chart series colors.",
+      "Don't add card shadows to in-flow work surfaces."
+    ]
+  }
+}

@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Employee assessments
 
-## Getting Started
+The home page is the bilingual sample workspace. The pilot workspace at `/pilot` uses server-side accounts, assignments, scoring, and results.
 
-First, run the development server:
+## Run the pilot locally
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Use Node.js 22.13 or later for the built-in SQLite driver.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Copy `.env.example` to `.env.local`.
+2. Set `ASSESSMENT_ADMIN_EMAILS` to a comma-separated list of administrator email addresses.
+3. Set `ASSESSMENT_LOCAL_MAIL=1` to print one-time sign-in links to your development terminal. This option works only with `next dev` and a loopback HTTP origin.
+4. Run `npm run dev` and open `http://localhost:3000/pilot`.
+5. Request your administrator sign-in link. In the pilot workspace, add an employee, create a question, create and open a session, and send the employee’s invitation from the session.
+6. Open the employee link in a private browser window to keep the administrator signed in. Submit the assessment, then close the session from the administrator window to release the result. Results also release after the scheduled closing date in the configured firm time zone.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The demo and pilot use separate data. A pilot starts empty.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Real inbox delivery
 
-## Learn More
+Set `ASSESSMENT_ORIGIN` to the app’s HTTPS origin. Set `ASSESSMENT_FROM` to an address on your verified Resend sending domain and `RESEND_API_KEY` to your sending key. Store both configuration and credentials in the deployment environment. [Resend email API documentation](https://resend.com/docs/api-reference/emails/send-email)
 
-To learn more about Next.js, take a look at the following resources:
+Set `ASSESSMENT_DATABASE_PATH` to a writable persistent volume on a single Node.js server. Back up the SQLite database with a SQLite-aware backup process. The default time zone for testing windows is `Europe/Tirane`. Assessment windows include the entire closing day.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Checks
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run build` checks the production build.
+- `npm run lint -- app` checks the application source.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Automatic emails containing assessment results, Excel and PDF exports, and device kiosk mode are outside this pilot.
