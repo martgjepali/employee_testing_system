@@ -20,8 +20,8 @@ Give the firm a permanent way to assess staff readiness annually and, when neede
 
 1. An administrator creates an independent session with a test date, an opening and closing window, selected questions and categories, and a list of participants.
 2. An administrator invites participants by email. Participants sign in through an email link, provide their first name, surname, and team, then complete and submit their assigned test.
-3. The system records the test date, start and finish times, and session. The initial question format is multiple choice with one correct answer worth one point. HR may revise the format later.
-4. Authorized administrators can see results as soon as a test is submitted and use the dashboard to compare groups and sessions. After the session closes, employees can review their own results and mistakes.
+3. The system records the test date, start and finish times, and session. New assessments contain exactly 100 multiple-choice questions, each with six choices and one correct answer worth one point.
+4. Authorized administrators can see results as soon as a test is submitted and use the dashboard to compare groups and sessions. After the session closes, employees can review their own results and mistakes. Both roles can see incorrect-answer counts by subject for the selected assessment and across the employee’s available results.
 
 ## Capabilities and Constraints
 

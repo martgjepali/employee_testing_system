@@ -2,10 +2,12 @@ export type Language = "en" | "it";
 export type LocalText = [string, string];
 export type Category = "accounting" | "labor" | "marketing" | "legal" | "general";
 export type Status = "draft" | "open" | "closed";
+export const ASSESSMENT_QUESTION_COUNT = 100;
+export const ANSWER_CHOICE_COUNT = 6;
 
 export const categories: Record<Category, LocalText> = {
   accounting: ["Accounting", "Contabilità"],
-  labor: ["Labor consultancy", "Consulenza del lavoro"],
+  labor: ["Labor consultancy (CDL)", "Consulenza del lavoro (CDL)"],
   marketing: ["Marketing", "Marketing"],
   legal: ["Legal", "Legale"],
   general: ["General knowledge", "Cultura generale"],
@@ -22,6 +24,12 @@ export type Question = {
   correct: number;
 };
 
+export function distinctAnswerChoices(options: LocalText[]) {
+  return [0, 1].every((language) =>
+    new Set(options.map((option) => option[language].trim().normalize("NFC").toLowerCase())).size === options.length,
+  );
+}
+
 export type Participant = { id: string; name: string; team: Team };
 export type Session = {
   id: string;
@@ -31,6 +39,7 @@ export type Session = {
   closes: string;
   type: "annual" | "midyear";
   status: Status;
+  format?: "100x6";
   questions: Question[];
   participants: Participant[];
 };
@@ -46,6 +55,19 @@ export type Result = {
 };
 
 export type WorkspaceData = { questions: Question[]; sessions: Session[]; results: Result[] };
+
+export function subjectPerformance(results: Result[]) {
+  const counts = new Map<Category, { answered: number; mistakes: number }>();
+  for (const result of results) {
+    for (const { question, selected } of result.answers) {
+      const count = counts.get(question.category) ?? { answered: 0, mistakes: 0 };
+      count.answered++;
+      if (selected !== question.correct) count.mistakes++;
+      counts.set(question.category, count);
+    }
+  }
+  return counts;
+}
 
 export function localDay(date: Date) {
   const year = date.getFullYear();

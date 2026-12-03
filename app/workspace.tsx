@@ -7,7 +7,7 @@ import { Icon, initials, translator, type IconName, type Translate } from "./ass
 import { Employees, QuestionBank, QuestionEditor, ResultReview, Results, SessionDetail, SessionEditor, SessionList } from "./admin";
 import { Dashboard } from "./dashboard";
 import { EmployeeHome, EmployeeTest } from "./employee";
-import { pilotRequest, type PilotAdmin, type PilotAttempt, type PilotState } from "./pilot-contract";
+import { pilotRequest, type PilotAdmin, type PilotAttempt, type PilotState, type PilotStatus } from "./pilot-contract";
 
 const storageKey = "employee-assessments-v1";
 const changeEvent = "assessments:change";
@@ -105,6 +105,9 @@ export function pilotError(error: unknown, t: Translate) {
     case "mail_failed": case "mail_not_configured":
       return t("We couldn’t send the email. Check the email configuration and try again.", "Impossibile inviare l’email. Verifica la configurazione e riprova.");
     case "invalid": return t("Check the information you entered and try again.", "Controlla i dati inseriti e riprova.");
+    case "question_count": return t("New assessments need exactly 100 questions.", "Le nuove valutazioni richiedono esattamente 100 domande.");
+    case "six_options": return t("Use questions with exactly six answer choices.", "Usa domande con esattamente sei opzioni di risposta.");
+    case "duplicate_choices": return t("Enter six distinct answer choices in each language.", "Inserisci sei opzioni di risposta diverse in ciascuna lingua.");
     default: return t("We couldn’t complete the action. Refresh and try again.", "Impossibile completare l’operazione. Aggiorna e riprova.");
   }
 }
@@ -234,7 +237,9 @@ export function AssessmentWorkspace({ pilot, onUpdate, onSignOut }: {
     go({ key: "employee" });
     if (!pilotEmployee) return;
     try {
-      onUpdate?.(await pilotRequest<PilotState>());
+      const next = await pilotRequest<PilotStatus>();
+      if (next.role === "signed-out") throw new Error("sign_in");
+      onUpdate?.(next);
     } catch (error) {
       setError(pilotError(error, t));
     }
@@ -256,7 +261,10 @@ export function AssessmentWorkspace({ pilot, onUpdate, onSignOut }: {
           onResults={() => go({ key: "results" })} onResult={(result) => showResult(result, { key: "results" })} />;
       case "questions":
         return <QuestionBank questions={data.questions} t={t} onCreate={() => go({ key: "question-form" })}
-          onEdit={(item) => go({ key: "question-form", id: item.id })} />;
+          onEdit={(item) => go({ key: "question-form", id: item.id })}
+          onAddSamples={pilot?.role === "admin" && data.questions.filter(({ id }) => id.startsWith("sample-v1-")).length < 100 ? async () => {
+            if (await mutate("add-sample-questions", {})) setNotice(t("Sample questions added to the bank.", "Domande di esempio aggiunte alla banca."));
+          } : undefined} />;
       case "question-form":
         return <QuestionEditor key={selectedId} question={question} t={t} onBack={() => go({ key: "questions" })} onSave={saveQuestion}
           onDelete={async (id) => {

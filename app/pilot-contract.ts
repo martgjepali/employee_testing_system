@@ -15,6 +15,8 @@ export type PilotEmployee = {
   today: string;
 };
 export type PilotState = PilotAdmin | PilotEmployee;
+export type PilotStatus = PilotState | { role: "signed-out" };
+export type SignInDelivery = "local" | "email";
 export type PilotAttempt = { sessionId: string; questions: TestQuestion[] };
 
 export async function pilotRequest<T>(action?: string, fields?: object): Promise<T> {

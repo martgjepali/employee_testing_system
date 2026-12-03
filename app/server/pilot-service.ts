@@ -1,8 +1,9 @@
 import { randomUUID } from "node:crypto";
 import type { DatabaseSync } from "node:sqlite";
-import { categories, isAcceptingSubmissions, teams, type Category, type LocalText, type Question, type Result, type Session, type Team } from "../assessment-data";
+import { ANSWER_CHOICE_COUNT, ASSESSMENT_QUESTION_COUNT, categories, distinctAnswerChoices, isAcceptingSubmissions, teams, type Category, type LocalText, type Question, type Result, type Session, type Team } from "../assessment-data";
 import type { AssignedSession, EmployeeRecord, PilotAdmin, PilotAttempt, PilotEmployee } from "../pilot-contract";
 import { database, transaction } from "./pilot-db";
+import { sampleQuestions } from "./sample-questions";
 
 export class PilotError extends Error {
   constructor(message: string, readonly status = 400) { super(message); }
@@ -68,11 +69,13 @@ export function saveEmployee(input: Record<string, unknown>) {
 export function saveQuestion(input: Record<string, unknown>) {
   const category = input.category as Category;
   requireValue(Object.hasOwn(categories, category));
-  requireValue(Array.isArray(input.options) && input.options.length === 4);
+  requireValue(Array.isArray(input.options) && input.options.length === ANSWER_CHOICE_COUNT, "six_options");
   const correct = input.correct as number;
-  requireValue(Number.isInteger(correct) && correct >= 0 && correct < 4);
+  requireValue(Number.isInteger(correct) && correct >= 0 && correct < ANSWER_CHOICE_COUNT);
+  const options = input.options.map(localText);
+  requireValue(distinctAnswerChoices(options), "duplicate_choices");
   const question: Question = {
-    id: text(input.id, 80), category, correct, text: localText(input.text), options: input.options.map(localText),
+    id: text(input.id, 80), category, correct, text: localText(input.text), options,
   };
   database().prepare("INSERT INTO questions VALUES (?, ?) ON CONFLICT(id) DO UPDATE SET body = excluded.body")
     .run(question.id, JSON.stringify(question));
@@ -80,6 +83,13 @@ export function saveQuestion(input: Record<string, unknown>) {
 
 export function deleteQuestion(id: unknown) {
   database().prepare("DELETE FROM questions WHERE id = ?").run(text(id, 80));
+}
+
+export function addSampleQuestions() {
+  transaction((db) => {
+    const insert = db.prepare("INSERT INTO questions VALUES (?, ?) ON CONFLICT(id) DO NOTHING");
+    for (const question of sampleQuestions) insert.run(question.id, JSON.stringify(question));
+  });
 }
 
 function storedSession(row: Record<string, unknown>, today: string): Session {
@@ -102,12 +112,16 @@ export function saveSession(input: Record<string, unknown>) {
     const existing = db.prepare("SELECT * FROM assessments WHERE id = ?").get(id);
     requireValue(!existing || existing.status === "draft", "not_draft", 409);
     const original = existing && storedSession(existing, firmDay());
+    const newFormat = !original || original.format === "100x6";
+    if (newFormat) requireValue(questionIds.length === ASSESSMENT_QUESTION_COUNT, "question_count", 409);
     const findQuestion = db.prepare("SELECT body FROM questions WHERE id = ?");
     const questions = questionIds.map((questionId) => {
       const row = findQuestion.get(questionId);
       const previous = original?.questions.find((question) => question.id === questionId);
       requireValue(row || previous, "question_missing", 409);
-      return row ? JSON.parse(String(row.body)) as Question : previous!;
+      const question = row ? JSON.parse(String(row.body)) as Question : previous!;
+      if (newFormat) requireValue(question.options.length === ANSWER_CHOICE_COUNT, "six_options", 409);
+      return question;
     });
     const findEmployee = db.prepare("SELECT id, name, team FROM employees WHERE id = ?");
     const participants = personIds.map((personId) => {
@@ -115,7 +129,7 @@ export function saveSession(input: Record<string, unknown>) {
       requireValue(person, "employee_missing", 409);
       return person as Session["participants"][number];
     });
-    const session: Session = { id, name, opens, date, closes, type, status: "draft", questions, participants };
+    const session: Session = { id, name, opens, date, closes, type, status: "draft", format: newFormat ? "100x6" : undefined, questions, participants };
     db.prepare("INSERT INTO assessments VALUES (?, 'draft', ?) ON CONFLICT(id) DO UPDATE SET body = excluded.body")
       .run(id, JSON.stringify(session));
     db.prepare("DELETE FROM assignments WHERE assessment_id = ?").run(id);

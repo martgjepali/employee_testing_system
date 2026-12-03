@@ -1,6 +1,6 @@
 import { after, NextRequest, NextResponse } from "next/server";
-import { account, isAdministrator, loginCookie, loginSeconds, origin, redeemLink, sendSignInLink, signedIn, signOut } from "../../server/pilot-auth";
-import { adminState, changeStatus, deleteQuestion, emailAddress, employeeState, inviteRecipient, PilotError, requireValue, saveEmployee, saveQuestion, saveSession, startAttempt, submitAttempt } from "../../server/pilot-service";
+import { account, isAdministrator, loginCookie, loginSeconds, origin, redeemLink, sendSignInLink, signInDelivery, signedIn, signOut } from "../../server/pilot-auth";
+import { addSampleQuestions, adminState, changeStatus, deleteQuestion, emailAddress, employeeState, inviteRecipient, PilotError, requireValue, saveEmployee, saveQuestion, saveSession, startAttempt, submitAttempt } from "../../server/pilot-service";
 
 function json(body: object, status = 200) {
   return NextResponse.json(body, { status, headers: { "Cache-Control": "private, no-store" } });
@@ -43,7 +43,7 @@ export function GET(request: NextRequest) {
   try {
     origin();
     const actor = signedIn(cookie);
-    requireValue(actor, "sign_in", 401);
+    if (!actor) return json({ role: "signed-out" });
     return json(actor.role === "admin" ? adminState() : employeeState(actor.employee));
   } catch (error) {
     return failure(error);
@@ -60,6 +60,7 @@ export async function POST(request: NextRequest) {
     const options = { httpOnly: true, secure: app.protocol === "https:", sameSite: "strict" as const, path: "/", maxAge: loginSeconds };
     if (action === "request-link") {
       const email = emailAddress(body.email);
+      const delivery = signInDelivery();
       after(async () => {
         try {
           if (account(email)) await sendSignInLink(email);
@@ -67,7 +68,7 @@ export async function POST(request: NextRequest) {
           console.error("Assessment sign-in email unavailable");
         }
       });
-      return json({ ok: true });
+      return json({ delivery });
     }
     if (action === "redeem-link") {
       const token = redeemLink(body.token, cookie);
@@ -101,6 +102,9 @@ export async function POST(request: NextRequest) {
         break;
       case "delete-question":
         deleteQuestion(body.id);
+        break;
+      case "add-sample-questions":
+        addSampleQuestions();
         break;
       case "save-session":
         saveSession(body);

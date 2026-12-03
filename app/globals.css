@@ -199,6 +199,17 @@ input[type="date"] { width: 100%; }
 .history-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 20px 17px; }
 .answer-list li { align-items: flex-start; }
 .answer-list p { margin-top: 4px; color: var(--muted); }
+.selection-hint { margin: 0 0 10px; color: var(--muted); font-size: .83rem; }
+.sample-bank { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 19px; padding: 17px 20px; }
+.sample-bank p { margin-top: 5px; color: var(--muted); font-size: .83rem; }
+.sample-label { color: var(--muted); }
+.subject-breakdown table { white-space: normal; font-variant-numeric: tabular-nums; }
+.subject-breakdown tbody th { background: var(--surface); color: var(--ink); border-top: 1px solid #edf1f7; }
+.subject-breakdown td, .subject-breakdown th { overflow-wrap: anywhere; height: 43px; }
+.subject-breakdown td:first-of-type, .subject-breakdown td:last-of-type { min-width: 58px; }
+.mistake-count { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; color: var(--blue-dark); font-weight: 650; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.answer-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; }
+.answer-subject { font-size: .78rem; font-weight: 620; }
 .answer-symbol { width: 31px; height: 31px; display: grid; place-items: center; flex: none; border-radius: 8px; }
 .answer-symbol.correct { color: #196449; background: #e3f6eb; }
 .answer-symbol.incorrect { color: #9b282c; background: #fff0f0; }

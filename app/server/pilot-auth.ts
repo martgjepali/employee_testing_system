@@ -37,15 +37,15 @@ export function account(email: string) {
   return employee && { role: "employee" as const, employee };
 }
 
-function mailMode() {
+export function signInDelivery() {
   const app = origin();
   if (process.env.NODE_ENV === "development" && process.env.ASSESSMENT_LOCAL_MAIL === "1" && isLoopback(app)) return "local";
   requireValue(process.env.RESEND_API_KEY && process.env.ASSESSMENT_FROM, "mail_not_configured", 503);
-  return "resend";
+  return "email";
 }
 
 export async function sendSignInLink(email: string, assessment?: string) {
-  const mode = mailMode();
+  const mode = signInDelivery();
   const token = randomBytes(32).toString("base64url");
   const hash = digest(token);
   const now = Date.now();
